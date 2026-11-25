@@ -1,0 +1,32 @@
+* { margin: 0;  padding: 0;}
+
+.grid-container
+{
+    gap: 10px;
+    background-color: pink;
+    display: grid;
+    /*---------- giving fix width to column -----------*/
+    /* grid-template-columns: 100px 100px 100px;
+    grid-template-columns: 100px 300px 100px;
+    grid-template-columns: 100px 200px 400px;
+
+    grid-template-rows: 100px 100px 100px;
+    grid-template-rows: 300px 100px 100px;
+    grid-template-rows: 100px 200px 100px; */
+
+    /* giving responsive width to column */
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-columns: 0.5fr 2fr 1fr;
+    grid-template-rows: 1fr 2fr 1fr;
+
+    height: 100vh;
+}
+
+.item
+{
+    background-color: cornflowerblue;
+    font-size: 50px;
+    text-align: center;
+    border: 2px solid black; 
+}

@@ -1,0 +1,28 @@
+.color-bg, .image-bg
+{
+    /* height: 200px; */
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    margin-top: 50px;
+}
+
+.color-bg
+{
+    background-color: aquamarine;
+    background-image: linear-gradient(red, orange 50%, yellow);
+    background-image: radial-gradient(red, orange , yellow);
+}
+
+.image-bg
+{
+    /* before performing below properties, make .image-bg height as 500px  */
+    background-image: url('rose.jpg');
+    background-repeat: no-repeat;
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-size: 100% 100%;
+
+    background-image: url('building.svg');
+    background-color: aqua;
+}

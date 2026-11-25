@@ -1,0 +1,27 @@
+.box1, .box2, .box3, .box4
+{
+    border: 2px solid black;
+}
+
+.box3
+{
+     /* top, right, bottom, left all 50px*/
+    /* margin: 50px;
+    margin-top: 100px; */
+
+    /* margin: 50px 100px; */
+    margin: 50px 100px 200px 90px;
+}
+
+.box3
+{
+    padding-left: 50px;
+    padding-top: 10px;
+}
+
+.box4
+{
+   width: 300px; 
+   padding-left: 300px;
+   box-sizing: border-box;
+}

@@ -1,0 +1,21 @@
+.item
+{
+    background-color: aqua;
+    border: 2px solid black;
+}
+
+.grid-container
+{
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px;
+    grid-template-rows: 100px 100px;
+    gap: 10px;
+    background-color: brown;
+    grid-template-areas: 
+    "item-1 item-2 item-2 item-3"
+    "item-1 item-4 item-5 item-5";
+    height: 400px;
+    align-content: center;
+    justify-content: center;
+    
+}
