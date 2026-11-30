@@ -1,0 +1,9 @@
+{
+    "id":12,
+    "name":"raj",
+    "address":{"city":"pune", "pincode":123456},
+    "skills":["java","sql","python"],
+    "married":true,
+    "login": Timestamp() ,
+    "doj":new Date("2026-01-01")
+}

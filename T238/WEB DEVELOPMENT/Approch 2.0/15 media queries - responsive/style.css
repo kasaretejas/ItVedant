@@ -46,18 +46,67 @@ body
 .product-details > .col > p
 {
     line-height: normal;
-    text-align: center;
 }
+ /* breakpoints of media query / responsive website
+screen larger than laptop ----> XL/XXL ---> larger than 1200px
+laptop screen size -> lg/large ----> 992px to 1200px
+tab screen size ----> md/medium ---> 768px to 992px
+mobile size --------> sm/small ----> smaller than 768px */
 
+/* for screen larger than laptop */
 @media(min-width:1200px)
 {
     .product-details
     {
         display: flex;
+        gap: 1%;
     }
     .product-details > .col
     {
-        margin-right: 1%;
+        color: red;
     }
     
+} 
+
+/* for laptop */
+@media(min-width:992px) and (max-width:1200px)
+{
+    .product-details
+    {
+        display: flex;
+        gap: 1%;
+    }
+    .product-details > .col
+    {
+        color: red;
+    }
+    
+} 
+
+/* for tab */
+@media(min-width:768px) and (max-width:992px)
+{
+    .product-details
+    {
+        display: flex;
+        gap: 1%;
+        flex-wrap: wrap;  /*dont allow content to go outside of parent div*/
+    }
+    .product-details > .col
+    {
+        flex: 0 0 47%; /* shring 0, grow 0, width of each col 47%*/
+        color:green;
+        margin-bottom: 1%;
+        /* box-sizing: border-box; */
+    }
+}
+/* for mobile  */
+@media(max-width:768px)
+{
+    .product-details > .col
+    {
+        
+        color:blue;
+        margin-bottom: 1%;
+    }
 }
