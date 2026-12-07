@@ -1,0 +1,14 @@
+to interact with person, we requred language likewise, 
+to interact with website, we requred language i.e Javascript
+
+why to use JS in web developemnt
+    1. to interact (to take input and to give result/output)
+    2. to add logic in website/ to make website intelligent
+        ex : text(html) --> color(css) ---> chanhe that color for every sec(JS)
+
+what to learn 
+    1. variable
+    2. data types
+    3. operators
+    4. flow control : conditional st, looping st, transfer st
+    5. functions

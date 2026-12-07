@@ -1,0 +1,19 @@
+.item
+{
+    background-color: grey;
+    font-size: 50px;
+    color: white;
+    border-radius: 10px;
+}
+
+.grid-container
+{
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+    gap: 10px;
+    grid-template-areas: 
+    "item-1 item-1 item-2 item-2"
+    "item-3 item-4 item-4 item-4"
+    "item-5 item-5 item-5 item-5";
+}
