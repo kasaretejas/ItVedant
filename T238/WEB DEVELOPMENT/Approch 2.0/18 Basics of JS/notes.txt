@@ -10,5 +10,5 @@ what to learn
     1. variable
     2. data types
     3. operators
-    4. flow control : conditional st, looping st, transfer st
+    4. flow control : conditional st, looping st, transfer st switch
     5. functions
