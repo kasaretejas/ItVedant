@@ -12,3 +12,61 @@ what to learn
     3. operators
     4. flow control : conditional st, looping st, transfer st switch
     5. functions
+
+
+conditional statements : 
+        - to make decisions based on condition
+        i have some action/s (print, equation, etc) but execution of that action/s
+        is depends on some condition that time we have to use
+        conditional statements
+
+syntax : 
+     if(condition)
+    {
+        body of if/action if condition is true
+    }
+    else
+    {
+       body of else/action if condition is false 
+    }
+
+
+
+    if(raining)
+    {
+        watch movie on netflix
+    }
+    else
+    {
+       go for bike ride 
+    }
+
+
+  ----> else if(condition) : use when you have multiple conditions
+
+    if(raining)
+    {
+        watch movie on netflix
+    }
+    else if(cloudy)
+    {
+        go for short ride
+    }
+    else
+    {
+        go to school
+    }
+
+
+looping statements : 
+    - when we have to execute certain action/s repeatedly
+    - there are 3 looping statements in JS  
+        - for loop, while loop, do while loop 
+    - for loop :  when we know the end
+        - display 1 to 20 numbers
+        - for (initializer; condition; inc/dec) {}
+    - while loop : whenwe dont know the end
+        - ask password to user until he ensters correct password
+        - while()
+    - do while : we have to execute task first and then check condition
+        - ATM machine, collect all info (language, accont type, etc) and then terrminate operation if pin is wrong
