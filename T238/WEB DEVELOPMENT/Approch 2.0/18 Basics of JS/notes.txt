@@ -70,3 +70,81 @@ looping statements :
         - while()
     - do while : we have to execute task first and then check condition
         - ATM machine, collect all info (language, accont type, etc) and then terrminate operation if pin is wrong
+
+
+transfer statements :
+    used to transfer control toward the loop or outside of loop based on condition
+    if we want to terrminate the loop use BREAK
+    if we want to skip current iteration and go fotr next, use CONTINUE
+
+    imagine you went shopping and allwed to do shopping as musch as u want
+    but if you get item worth 499, skip that item and got for next. (CONTINUE)
+
+    if you get worth 199, immidetly stop the shopping (BREAK)
+
+switch case : 
+    use when entire solution/code depends on only one input
+    conditional statements use when we have different conditions
+
+----------------------------FUNCTIONS---------------------------------
+
+----
+---
+logic to add 2 numbers
+--------
+-----
+logic to add 2 numbers ----> repeated code
+---
+----
+logic to add 2 numbers ----> repeated code
+
+-----
+
+problem :
+    in above example we have seen that logic to add 2 numbers requires repeatedly
+    code is getting repeated
+solution : 
+    write this logic onces and call it whenever we requred
+
+we wrote repeated logic once and called it whenever we requred
+this precess is called as function
+
+---------syntax of function :
+function functionName()  ------> function defination/defining a function
+{
+    logic 
+}
+
+functionName() ----------------> function calling
+
+
+
+-----------example of function :
+
+function addTwoNumbers()  ------> function defination/defining a function
+{
+    logic to add 2 numbers
+}
+
+addTwoNumbers() ---------------> function calling
+
+//function is a block of code, executes ONLY when we CALL it!
+
+
+//there are two types of functions
+    1. user defained ---> check in 8_functions.js 
+    2. built in
+        there is built code in js available to solve complex task.
+        these built code is defined inside a block of code, called as built in functions 
+        these built in functions execute/envokes only when we call it 
+        ex : "hello".toUpperCase() ---> this will gives output as HELLO
+
+
+
+
+
+
+
+
+
+

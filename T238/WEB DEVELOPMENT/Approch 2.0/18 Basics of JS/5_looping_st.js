@@ -18,5 +18,39 @@ for(let i=20; i>=15; i--)
 //while loop syntax
     //while (condition) {}
 
+console.log("--- 1 to 5 using while ----");
+let i=1;
+while(i<=5)
+{
+    console.log(i); //1 2 3
+    i++
+}
+
+// console.log("--- ask password until user enters right ----");
+// let actual_password= "abcd";
+// let entered_password="";
+
+
 //do while loop syntax
     //do { logic } while (condition)
+do
+    {
+        console.log("it is true"); 
+    }
+while(23<9)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
