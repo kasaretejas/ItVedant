@@ -23,6 +23,23 @@ let [x,,z] = marks
 console.log(x); //45
 console.log(z); //56
 
+//object destructing
+console.log("----- object destructing -------");
+
+let employee = {id:24, name:"raj", city:"pune"}
+    //1. create variable having exact same name as keys in the object
+    //2. use {} since we are destructing object
+
+// let {id, name, phone} = employee
+// console.log(id);
+// console.log(name);
+// console.log(phone);
+
+//while object destructing you can chnge sequence
+let {name, id} = employee
+console.log(id);
+console.log(name);
+
 
 
 

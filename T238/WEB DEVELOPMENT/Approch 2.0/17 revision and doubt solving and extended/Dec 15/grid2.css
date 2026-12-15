@@ -1,0 +1,15 @@
+.container
+{
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+    grid-template-areas: 
+    "item1 item2 item2 item3"
+    "item1 item4 item5 item6"
+    "item1 item7 item8 item6";
+    gap: 10px;
+}
+
+.item1, .item2, .item6 { background-color: green;}
+.item3, .item5, .item7 {background-color: red;}
+.item4, .item8 {background-color: orange;}
